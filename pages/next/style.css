@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@400;700&display=swap');
+body {
+  background-image: url("../../Assets/Background_2.png");
+  background-size: cover; /* Ensures the image covers the entire background */
+  background-repeat: no-repeat; /* Prevents the image from repeating */
+  background-position: center; /* Ensures the background is centered */
+  background-attachment: fixed; /* Locks the background in place */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+#bottom-left-placeholder {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 150px; /* Adjust the size as needed */
+  height: auto; /* Maintains aspect ratio */
+}
+
+#bottom-left-placeholder img {
+  max-width: 100%; /* Ensures the image scales within its container */
+  height: auto; /* Maintains aspect ratio */
+}
+

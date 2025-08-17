@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@400;700&display=swap');
+
+body {
+  display: flex; /* Enables flexbox layout */
+  flex-direction: column; /* Stacks the elements vertically */
+  justify-content: center; /* Horizontally centers the content */
+  align-items: center; /* Centers content horizontally */
+  height: 100vh; /* Ensures the body takes up the full viewport height */
+  margin: 0; /* Removes default margin */
+  padding-left: 0; /* Removes horizontal padding */
+  transform: none; /* Removes translation */
+  background-image: url("../../Assets/Background_1_blure.png");
+  background-size: cover; /* Ensures the image covers the entire background */
+  background-repeat: no-repeat; /* Prevents the image from repeating */
+  background-position: center; /* Centers the image */
+  background-attachment: fixed; /* Locks the background in place */
+  text-align: center; /* Centers the text content */
+  font-family: 'Grenze Gotisch', cursive; /* Applies the Grenze Gotisch font */
+}
+
+h1 {
+  font-size: 48px; /* Sets the font size to 48px */
+}
+
+h1, button {
+  color: #BF9C0F; /* Sets the text color */
+  text-shadow: -1px -1px 0 #000000, 1px -1px 0 #000000, -1px 1px 0 #000000, 1px 1px 0 #000000; /* Creates an outline effect */
+}
+
+button {
+  margin-top: 10px; /* Adds a 10px gap between the text and the button */
+  background-color: #5C2103; /* Sets the background color of the button */
+  color: #FFFFFF; /* Sets the text color of the button to white */
+}
